@@ -3,7 +3,7 @@
 
 package:
   name: r-ggstats
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: adb1782b5b2e5067e7171409908eec7751eb0090086a22a9f2af219f9d747cd7
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
